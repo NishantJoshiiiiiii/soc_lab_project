@@ -1,7 +1,7 @@
 Introduction to Incident Response
 -->Objective
 
-   The objective of this lab is to introduce students to the fundamental concepts of Incident Response (IR), explain the NIST IR lifecycle, and demonstrate how SOC Analysts detect, investigate, and respond to basic security threats on Windows systems.
+   The objective of this lab is to introduce the fundamental concepts of Incident Response (IR), explain the NIST IR lifecycle, and demonstrate how SOC Analysts detect, investigate, and respond to basic security threats on Windows systems.
    The lab focuses heavily on detecting and responding to an RDP brute-force attack, which is a common real-world incident handled by SOC teams.
 
    What is Incident Response?
