@@ -1,7 +1,7 @@
 Linux Incident Response Lab
 -->Objective
 
-   The objective of this lab is to teach students how to detect, analyze, contain, and remove malicious scripts commonly dropped inside the /tmp directory on Linux systems.
+   The objective of this lab is to detect, analyze, contain, and remove malicious scripts commonly dropped inside the /tmp directory on Linux systems.
    This exercise helps SOC Analysts understand how attackers use temporary directories for staging payloads and how to respond effectively using standard Linux investigation commands.
 
 -->Lab Overview
